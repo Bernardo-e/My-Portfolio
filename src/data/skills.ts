@@ -60,6 +60,21 @@ export const skillCategories: SkillCategory[] = [
       { name: "Vercel", category: "tools", level: 5 },
       { name: "Figma", category: "tools", level: 5 },
     ]
+  },
+  {
+    id: "cloud-security",
+    label: "Cloud & Security",
+    color: "#6366f1",
+    skills: [
+      { name: "AWS", category: "cloud-security", level: 3 },
+      { name: "Linux", category: "cloud-security", level: 3 },
+      { name: "IAM", category: "cloud-security", level: 3 },
+      { name: "Networking", category: "cloud-security", level: 3 },
+      { name: "Terraform", category: "cloud-security", level: 3 },
+      { name: "Docker", category: "cloud-security", level: 3 },
+      { name: "Python", category: "cloud-security", level: 4 },
+      { name: "DevSecOps", category: "cloud-security", level: 3 },
+    ]
   }
 ];
 

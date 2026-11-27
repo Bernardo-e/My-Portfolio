@@ -269,7 +269,7 @@ export function SkillsSection() {
             transition={{ delay: 0.3 }}
             className="font-sans text-sm text-white/70 mt-3 max-w-md"
           >
-            The technologies I use to build products that scale.
+            The technologies I use to build secure, scalable products and cloud-based systems.
           </motion.p>
         </div>
 

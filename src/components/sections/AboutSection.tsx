@@ -7,7 +7,7 @@ const stats = [
   { value: 9.32, suffix: "", label: "Current CGPA" },
   { value: 7, suffix: "+", label: "Projects Built" },
   { value: 1, suffix: "", label: "Hackathon Win" },
-  { value: 1, suffix: "", label: "AWS Club Selected" }
+  { value: 4, suffix: "", label: "Clubs Selected" }
 ];
 
 const traits = ["Craftsman", "Builder", "Visionary"];
@@ -107,8 +107,8 @@ export function AboutSection() {
             transition={{ duration: 1.0, ease: [0.16, 1, 0.3, 1], delay: 0.1 }}
             className="font-display font-extralight text-[clamp(2rem,4vw,3.5rem)] leading-[1.1] tracking-tight text-white"
           >
-            I build digital products<br />
-            <em className="not-italic text-white/70">that feel inevitable.</em>
+            I build secure digital<br />
+            <em className="not-italic text-white/70">products that scale.</em>
           </motion.h2>
 
           <motion.p
@@ -117,7 +117,7 @@ export function AboutSection() {
             transition={{ duration: 1.0, ease: [0.16, 1, 0.3, 1], delay: 0.25 }}
             className="font-sans text-sm leading-relaxed text-white/92 max-w-md"
           >
-            I am a Full Stack Developer dedicated to building impactful products rather than just applications. Focused on engineering clean, scalable systems with high-quality UI/UX, I love solving real-world problems. I thrive on continuous learning, team collaboration, and crafting thoughtful software that creates real value.
+            I am a Computer Science student focused on Cloud Security and Cybersecurity, with experience building full-stack applications and digital products. I enjoy exploring cloud infrastructure, secure software development, and security automation while continuously improving my engineering skills.
           </motion.p>
 
           {/* Trait pills */}
@@ -167,9 +167,9 @@ export function AboutSection() {
 
               <div className="space-y-3">
                 {[
-                  ["Specialty", "Full Stack Developer"],
-                  ["Focus", "SaaS · Web Apps · Databases"],
-                  ["Approach", "Build right. Ship fast. Iterate."],
+                  ["Specialty", "Cloud Security & Cybersecurity"],
+                  ["Focus", "AWS • Cloud Platforms • IAM • Secure Applications"],
+                  ["Approach", "Build right. Secure deeply. Iterate."],
                   ["Status", "Open to Internship Opportunities"],
                 ].map(([key, val]) => (
                   <div key={key} className="flex justify-between items-center border-b border-white/[0.04] pb-3">

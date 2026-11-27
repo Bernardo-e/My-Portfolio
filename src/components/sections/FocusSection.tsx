@@ -18,33 +18,33 @@ export function FocusSection() {
 
   const focusList: FocusItem[] = [
     {
-      title: "Full Stack Development",
-      subtitle: "Building responsive architectures, optimized API controllers, and secure middleware.",
-      metric: "Next.js / Node.js",
+      title: "Cloud Security & Cybersecurity",
+      subtitle: "Exploring cloud infrastructure protection, identity and access management, threat analysis, and security automation.",
+      metric: "AWS / IAM / DevSecOps",
       glowColor: "rgba(14,165,233,0.15)" // Blue
+    },
+    {
+      title: "Cloud Platforms & Infrastructure",
+      subtitle: "Learning containerized deployments, Linux environments, networking fundamentals, and infrastructure as code.",
+      metric: "Linux / Docker / Terraform",
+      glowColor: "rgba(168,85,247,0.15)" // Purple
+    },
+    {
+      title: "Full Stack Development",
+      subtitle: "Building responsive architectures, optimized API controllers, and role-based security middleware.",
+      metric: "Next.js / Node.js",
+      glowColor: "rgba(16,185,129,0.15)" // Emerald
     },
     {
       title: "Data Structures & Algorithms",
       subtitle: "Designing efficient computational pipelines, caching systems, and time-optimal search methods.",
       metric: "LeetCode / Python / C",
-      glowColor: "rgba(168,85,247,0.15)" // Purple
-    },
-    {
-      title: "Product Engineering",
-      subtitle: "Bridging the gap between code quality, conversion mechanics, and end-user behavior.",
-      metric: "Metrics-Driven",
-      glowColor: "rgba(16,185,129,0.15)" // Emerald
-    },
-    {
-      title: "Modern UI/UX",
-      subtitle: "Architecting interactive design systems, fluid micro-animations, and clean typography layouts.",
-      metric: "Figma / Tailwind",
       glowColor: "rgba(236,72,153,0.15)" // Pink
     },
     {
-      title: "Scalable Web Applications",
-      subtitle: "Configuring serverless databases, edge routing, memory queues, and high-concurrency assets.",
-      metric: "PostgreSQL / Redis",
+      title: "Secure Software & Scalable Systems",
+      subtitle: "Configuring serverless databases, edge routing, authentication flows, and resilient web backends.",
+      metric: "PostgreSQL / FastAPI",
       glowColor: "rgba(6,182,212,0.15)" // Cyan
     }
   ];

@@ -115,7 +115,7 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                   Bernardo
                 </h2>
                 <p className="font-mono text-[10px] tracking-wider text-white/60">
-                  Software Engineer Intern | Full Stack Developer Intern
+                  Cloud Security & Cybersecurity | Full Stack Development
                 </p>
               </div>
 

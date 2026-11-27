@@ -27,10 +27,13 @@ const fontMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Bernardo | Full-Stack Developer",
-  description: "Computer Science student and Full Stack Developer building modern digital products like Campus Orbit, ShadowNet AI, BERD AI Resume, BERD Habit, BERD Focus, BERD To Do List, and BERD Vault.",
+  title: "Bernardo | Cloud Security & Cybersecurity",
+  description: "Cloud Security & Cybersecurity focused developer with a Full Stack Development foundation, building secure digital products like Campus Orbit, ShadowNet AI, BERD AI Resume, BERD Habit, BERD Focus, BERD To Do List, and BERD Vault.",
   keywords: [
     "Bernardo",
+    "Cloud Security",
+    "Cybersecurity",
+    "AWS",
     "Full Stack Developer",
     "B.E. Computer Science",
     "Sathyabama Institute of Science and Technology",
@@ -48,14 +51,14 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://github.com/Bernardo-e",
-    title: "Bernardo | Full-Stack Developer",
-    description: "Explore the portfolio of Bernardo, a Full Stack Developer from Sathyabama Institute of Science and Technology.",
+    title: "Bernardo | Cloud Security & Cybersecurity",
+    description: "Explore the portfolio of Bernardo, a Cloud Security & Cybersecurity focused developer with a Full Stack Development foundation from Sathyabama Institute of Science and Technology.",
     siteName: "Bernardo Portfolio",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Bernardo | Full-Stack Developer",
-    description: "Computer Science student and Full Stack Developer building modern digital products.",
+    title: "Bernardo | Cloud Security & Cybersecurity",
+    description: "Cloud Security & Cybersecurity focused developer with a Full Stack Development foundation building secure digital products.",
     creator: "@Bernardo_e",
   },
   robots: {

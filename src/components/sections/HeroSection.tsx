@@ -108,7 +108,7 @@ export function HeroSection() {
             variants={lineVariants}
             className="font-sans font-light text-[clamp(0.65rem,1.8vw,0.9rem)] tracking-[0.22em] text-white/80 mt-3 uppercase text-center max-w-2xl"
           >
-            Full Stack Developer&nbsp;&nbsp;·&nbsp;&nbsp;Product Builder&nbsp;&nbsp;·&nbsp;&nbsp;Computer Science Student
+            CLOUD SECURITY • CYBERSECURITY • COMPUTER SCIENCE STUDENT
           </motion.p>
         </motion.div>
 
@@ -119,7 +119,7 @@ export function HeroSection() {
           transition={{ delay: 0.45, duration: 0.8 }}
           className="font-sans text-sm leading-relaxed text-white/70 max-w-xl mt-2"
         >
-          I am a Full Stack Developer passionate about building modern web applications and digital products that solve real-world problems. I enjoy transforming ideas into scalable, user-focused experiences while continuously learning new technologies and improving my engineering skills.
+          I am a Computer Science student focused on Cloud Security and Cybersecurity, with a strong foundation in Full Stack Development. I enjoy building secure, scalable applications and exploring cloud platforms, security automation, and technologies that solve real-world problems.
         </motion.p>
 
         {/* CTA Buttons */}

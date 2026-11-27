@@ -21,7 +21,7 @@ export function HighlightsSection() {
     {
       id: "cgpa",
       value: "9.32",
-      label: "Cumulative CGPA (CSE)",
+      label: "CUMULATIVE CGPA (CSE)",
       glowColor: "rgba(14,165,233,0.15)", // Blue
       icon: (
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
@@ -33,7 +33,7 @@ export function HighlightsSection() {
     {
       id: "hackathon",
       value: "Winner",
-      label: "Hackathon Winner",
+      label: "HACKATHON WINNER",
       glowColor: "rgba(168,85,247,0.15)", // Purple
       icon: (
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
@@ -48,7 +48,7 @@ export function HighlightsSection() {
     {
       id: "projects",
       value: "7+",
-      label: "Projects Shipped",
+      label: "PROJECTS SHIPPED",
       glowColor: "rgba(16,185,129,0.15)", // Emerald
       icon: (
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
@@ -60,8 +60,8 @@ export function HighlightsSection() {
     },
     {
       id: "stack",
-      value: "Full Stack",
-      label: "Developer & Product Builder",
+      value: "Cloud Security",
+      label: "CYBERSECURITY & CLOUD FOCUS",
       glowColor: "rgba(236,72,153,0.15)", // Pink
       icon: (
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
@@ -71,9 +71,9 @@ export function HighlightsSection() {
       )
     },
     {
-      id: "aws",
-      value: "Member",
-      label: "AWS Club Selected Member",
+      id: "clubs",
+      value: "4",
+      label: "CLUBS SELECTED",
       glowColor: "rgba(245,158,11,0.15)", // Amber
       icon: (
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">

@@ -25,7 +25,7 @@ export function AchievementsSection() {
       category: "Competition",
       title: "Hackathon Winner",
       description: "Secured first place in the university-wide 36-hour hackathon, designing and deploying an innovative full-stack network security threat model.",
-      date: "2024",
+      date: "2026",
       glowColor: "rgba(124,58,237,0.15)", // Purple
       icon: (
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
@@ -39,7 +39,7 @@ export function AchievementsSection() {
       category: "Leadership",
       title: "AWS Club Selected Member",
       description: "Selected as an official member of the campus AWS Cloud Club, collaborating on cloud deployments, operations, and technical workshops.",
-      date: "2024 - Present",
+      date: "2026 - Present",
       glowColor: "rgba(16,185,129,0.15)", // Emerald
       icon: (
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
@@ -53,7 +53,7 @@ export function AchievementsSection() {
       category: "Academic",
       title: "9.32 CGPA",
       description: "Consistent top academic performer, maintaining a 9.32 GPA in B.E. Computer Science and Engineering at Sathyabama Institute of Science and Technology.",
-      date: "2025 - Present",
+      date: "2026 - Present",
       glowColor: "rgba(14,165,233,0.15)", // Blue
       icon: (
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
@@ -68,7 +68,7 @@ export function AchievementsSection() {
       category: "Engineering",
       title: "Completed Multiple Full Stack Projects",
       description: "Successfully built and deployed multiple production-grade web applications from scratch, utilizing relational and serverless databases.",
-      date: "2023 - 2026",
+      date: "2026 - Present",
       glowColor: "rgba(245,158,11,0.15)", // Amber
       icon: (
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
@@ -140,7 +140,7 @@ export function AchievementsSection() {
                 onMouseEnter={() => setHoveredCard(item.id)}
                 onMouseLeave={handleMouseLeave}
                 style={{
-                  transform: isHovered 
+                  transform: isHovered
                     ? "perspective(1000px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-5px) translateZ(0)"
                     : "perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0px) translateZ(0)",
                   transition: "transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 1)",

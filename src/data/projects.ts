@@ -17,7 +17,7 @@ export const projects: Project[] = [
       { label: "Type", value: "Flagship" },
       { label: "Status", value: "Deployed" }
     ],
-    date: "2024",
+    date: "2026",
     problem: "Students lack a unified, user-friendly system to search, compare, and explore higher education institutions, leading to confusion and suboptimal academic choices.",
     solution: "Built a college discovery portal with discussion forums, custom comparison matrices, college admission odds predictors, and personalized tracking dashboards.",
     features: [
@@ -45,7 +45,7 @@ export const projects: Project[] = [
       { label: "Engine", value: "NetworkX" },
       { label: "Analytics", value: "Scikit-learn" }
     ],
-    date: "2024",
+    date: "2026",
     problem: "Visualizing threat propagation vectors across complex enterprise networks is difficult, leading to slow vulnerability containment times.",
     solution: "Developed a digital twin network simulation mapping attack routes, node risks, and vulnerability indexes dynamically.",
     features: [
@@ -73,7 +73,7 @@ export const projects: Project[] = [
       { label: "UI", value: "Modern UX" },
       { label: "Status", value: "Deployed" }
     ],
-    date: "2024",
+    date: "2026",
     problem: "Job applicants struggle to write targeted CV bullet points and format resume sheets according to modern recruiting standards.",
     solution: "Engineered a builder utility combining LLM prompt APIs with an interactive editor to suggest achievements and construct structured layouts.",
     features: [
@@ -101,7 +101,7 @@ export const projects: Project[] = [
       { label: "Gamification", value: "Plant Growth" },
       { label: "Status", value: "Live" }
     ],
-    date: "2023",
+    date: "2026",
     problem: "Habit trackers are usually dry logs, yielding low user retention rates over extended monitoring cycles.",
     solution: "Gamified Streaks with a progression system where routines feed growth matrices.",
     features: [
@@ -129,7 +129,7 @@ export const projects: Project[] = [
       { label: "Focus", value: "Pomodoro" },
       { label: "Status", value: "Live" }
     ],
-    date: "2023",
+    date: "2026",
     problem: "Frequent context switching and browser notifications erode deep work productivity periods.",
     solution: "Designed a clean Pomodoro utility with ambient audio loops and strict progress alerts.",
     features: [
@@ -157,7 +157,7 @@ export const projects: Project[] = [
       { label: "Workflow", value: "Productivity" },
       { label: "Status", value: "Live" }
     ],
-    date: "2023",
+    date: "2026",
     problem: "To-do lists are often cluttered and laggy, reducing the motivation to catalog daily achievements.",
     solution: "Built a fast, single-page checklist featuring animated states and task prioritization sorting.",
     features: [
@@ -185,7 +185,7 @@ export const projects: Project[] = [
       { label: "Security", value: "RBAC" },
       { label: "Status", value: "In Development" }
     ],
-    date: "2023",
+    date: "2026",
     problem: "Students lack structured notes repositories, forcing them to rely on scattered chats and unverified documents before exams.",
     solution: "Constructing a secure notes repository featuring document moderation rules and role-based permissions.",
     features: [
@@ -213,7 +213,7 @@ export const projects: Project[] = [
       { label: "Charts", value: "Visual" },
       { label: "Status", value: "Live" }
     ],
-    date: "2024",
+    date: "2026",
     problem: "Manually logging expenses is tedious, and most budgeting apps are overly complex for everyday personal use.",
     solution: "Built a streamlined expense tracker with intuitive forms, real-time category breakdowns, and clear visual budget progress.",
     features: [
